@@ -1,0 +1,10 @@
+.reg { max-width: 900px; margin: 30px auto; font-family: Arial; }
+.reg nav a { margin-right: 15px; }
+.reg table { border-collapse: collapse; width: 100%; }
+.reg th, .reg td { border: 1px solid gray; padding: 6px; text-align: left; }
+.reg button { border: 1px solid #999; padding: 2px 10px; margin-left: 6px; }
+.reg .info-box { border: 1px solid gray; padding: 10px; margin: 10px 0; }
+.reg .ok { color: green; }
+.reg .full { color: red; }
+.reg .msg-success { color: green; }
+.reg .msg-error { color: red; }
